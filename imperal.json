@@ -1,6 +1,6 @@
 {
   "manifest_schema_version": 3,
-  "sdk_version": "5.13.0",
+  "sdk_version": "6.21.0",
   "app_id": "vanta-connector",
   "version": "0.1.0",
   "name": "Vanta",
@@ -57,17 +57,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -138,8 +133,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "connection_id",
           "label",
           "base_url"
@@ -180,17 +173,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -257,8 +245,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "ok",
           "detail"
         ],
@@ -289,17 +275,12 @@
           "VantaConnection": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -370,8 +351,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "connection_id",
               "label",
               "base_url"
@@ -383,17 +362,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -459,8 +433,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "connections"
         ],
         "title": "ConnectionList",
@@ -515,17 +487,12 @@
           "VantaTest": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -592,8 +559,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "status",
               "test_id",
               "name",
@@ -607,17 +572,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -687,8 +647,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "tests",
           "next_page_cursor"
         ],
@@ -732,17 +690,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -809,8 +762,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "status",
           "test_id",
           "name",
@@ -865,17 +816,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -942,8 +888,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "status",
           "test_id",
           "name",
@@ -1002,17 +946,12 @@
           "VantaControl": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -1079,8 +1018,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "status",
               "control_id",
               "name",
@@ -1094,17 +1031,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1174,8 +1106,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "controls",
           "next_page_cursor"
         ],
@@ -1219,17 +1149,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1296,8 +1221,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "status",
           "control_id",
           "name",
@@ -1338,17 +1261,12 @@
           "VantaFramework": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -1415,8 +1333,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "status",
               "framework_id",
               "name",
@@ -1430,17 +1346,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1506,8 +1417,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "frameworks"
         ],
         "title": "FrameworkList",
@@ -1562,15 +1471,9 @@
           "VantaRisk": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
                 "title": "Title",
@@ -1639,7 +1542,6 @@
               }
             },
             "required": [
-              "id",
               "title",
               "status",
               "risk_id",
@@ -1654,17 +1556,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -1734,8 +1631,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "risks",
           "next_page_cursor"
         ],
@@ -1779,15 +1674,9 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
             "title": "Title",
@@ -1856,7 +1745,6 @@
           }
         },
         "required": [
-          "id",
           "title",
           "status",
           "risk_id",
@@ -1930,15 +1818,9 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
             "title": "Title",
@@ -2007,7 +1889,6 @@
           }
         },
         "required": [
-          "id",
           "title",
           "status",
           "risk_id",
@@ -2087,15 +1968,9 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
             "title": "Title",
@@ -2164,7 +2039,6 @@
           }
         },
         "required": [
-          "id",
           "title",
           "status",
           "risk_id",
@@ -2206,17 +2080,12 @@
           "VantaRiskScenario": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -2283,8 +2152,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "scenario_id",
               "name"
             ],
@@ -2295,17 +2162,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2371,8 +2233,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "scenarios"
         ],
         "title": "RiskScenarioList",
@@ -2421,17 +2281,12 @@
           "VantaVendor": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -2510,8 +2365,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "vendor_id",
               "name",
               "risk_tier",
@@ -2525,17 +2378,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2605,8 +2453,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "vendors",
           "next_page_cursor"
         ],
@@ -2650,17 +2496,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2739,8 +2580,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "vendor_id",
           "name",
           "risk_tier",
@@ -2801,17 +2640,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -2890,8 +2724,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "vendor_id",
           "name",
           "risk_tier",
@@ -2952,17 +2784,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3041,8 +2868,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "vendor_id",
           "name",
           "risk_tier",
@@ -3095,17 +2920,12 @@
           "VantaDocument": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -3172,8 +2992,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "status",
               "document_id",
               "name",
@@ -3187,17 +3005,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3267,8 +3080,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "documents",
           "next_page_cursor"
         ],
@@ -3312,17 +3123,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3389,8 +3195,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "status",
           "document_id",
           "name",
@@ -3443,17 +3247,12 @@
           "VantaPerson": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -3532,8 +3331,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "person_id",
               "name",
               "email",
@@ -3547,17 +3344,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3627,8 +3419,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "people",
           "next_page_cursor"
         ],
@@ -3672,17 +3462,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3761,8 +3546,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "person_id",
           "name",
           "email",
@@ -3803,17 +3586,12 @@
           "VantaIntegration": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -3876,8 +3654,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "status",
               "integration_id",
               "name",
@@ -3890,17 +3666,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -3966,8 +3737,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "integrations"
         ],
         "title": "IntegrationList",
@@ -4010,17 +3779,12 @@
           "VantaGroup": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -4091,8 +3855,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "group_id",
               "name",
               "member_count"
@@ -4104,17 +3866,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -4180,8 +3937,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "groups"
         ],
         "title": "GroupList",
@@ -4230,17 +3985,12 @@
           "VantaComputer": {
             "properties": {
               "id": {
-                "anyOf": [
-                  {
-                    "type": "string"
-                  },
-                  {
-                    "type": "integer"
-                  }
-                ],
-                "title": "Id"
+                "default": "",
+                "title": "Id",
+                "type": "string"
               },
               "title": {
+                "default": "",
                 "title": "Title",
                 "type": "string"
               },
@@ -4315,8 +4065,6 @@
               }
             },
             "required": [
-              "id",
-              "title",
               "computer_id",
               "owner_email",
               "hostname",
@@ -4329,17 +4077,12 @@
         },
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -4409,8 +4152,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "computers",
           "next_page_cursor"
         ],
@@ -4446,17 +4187,12 @@
       "return_schema": {
         "properties": {
           "id": {
-            "anyOf": [
-              {
-                "type": "string"
-              },
-              {
-                "type": "integer"
-              }
-            ],
-            "title": "Id"
+            "default": "",
+            "title": "Id",
+            "type": "string"
           },
           "title": {
+            "default": "",
             "title": "Title",
             "type": "string"
           },
@@ -4551,8 +4287,6 @@
           }
         },
         "required": [
-          "id",
-          "title",
           "organization",
           "failing_tests",
           "total_tests",
@@ -4577,7 +4311,7 @@
   "signals": [],
   "schedules": [],
   "required_scopes": [],
-  "icon_size_bytes": 583,
+  "icon_size_bytes": 6984,
   "lifecycle": {
     "health_check": {
       "interval_sec": 60
@@ -4596,22 +4330,15 @@
   ],
   "panels": [
     {
-      "panel_id": "secrets",
-      "slot": "right",
-      "title": "Secrets",
-      "tree": {},
-      "icon": "KeyRound",
-      "refresh": "manual",
-      "center_overlay": false
-    },
-    {
       "panel_id": "vanta_sidebar",
       "slot": "left",
       "title": "Vanta",
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": false
+      "center_overlay": false,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "vanta_connect_help",
@@ -4620,7 +4347,9 @@
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "vanta_overview",
@@ -4629,7 +4358,9 @@
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "vanta_tests",
@@ -4638,7 +4369,9 @@
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "vanta_controls",
@@ -4647,7 +4380,9 @@
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "vanta_frameworks",
@@ -4656,7 +4391,9 @@
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "vanta_risks",
@@ -4665,7 +4402,9 @@
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "vanta_vendors",
@@ -4674,7 +4413,9 @@
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "vanta_documents",
@@ -4683,7 +4424,9 @@
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "vanta_people",
@@ -4692,7 +4435,9 @@
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "vanta_integrations",
@@ -4701,7 +4446,9 @@
       "tree": {},
       "icon": "",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     },
     {
       "panel_id": "vanta_settings",
@@ -4710,7 +4457,9 @@
       "tree": {},
       "icon": "Settings",
       "refresh": "manual",
-      "center_overlay": true
+      "center_overlay": true,
+      "stale_while_revalidate": true,
+      "cache_ttl": 60
     }
   ],
   "pricing": {
